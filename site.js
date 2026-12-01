@@ -5,9 +5,9 @@ const hero = $(".hero");
 const heroPhoto = $(".hero-photo");
 const overlay = $(".dive-overlay");
 const tracks = [
-  {title:"Competitions",copy:"Design, prototype and test your ideas in robotics and engineering challenges.",label:"Browse competitions",href:"https://techfest.org/competitions",image:"compete",alt:"Wheeled engineering competition robot on a blue-lit floor"},
+  {title:"Competitions",copy:"Design, prototype and test your ideas in robotics and engineering challenges.",label:"Browse competitions",href:"https://techfest.org/competitions",image:"compete",alt:"Wheeled student competition robot on a plywood test track"},
   {title:"Workshops",copy:"Learn by building. Explore sessions in robotics, electronics, AI and software.",label:"Browse workshops",href:"https://techfest.org/workshops",image:"learn",alt:"Students working on electronics beside an oscilloscope"},
-  {title:"Exhibitions and talks",copy:"See prototypes and installations, and hear how researchers and engineers approach their work.",label:"View the official programme",href:"https://techfest.org/",image:"explore",alt:"Visitors at an illuminated science exhibition"}
+  {title:"Exhibitions and talks",copy:"See prototypes and installations, and hear how researchers and engineers approach their work.",label:"View the official programme",href:"https://techfest.org/",image:"explore",alt:"Students examining an engineering prototype at an exhibition"}
 ];
 
 hero.addEventListener("pointermove",event => {
@@ -52,7 +52,7 @@ function choose(index, focus=false) {
   link.firstChild.textContent=track.label+" ";
   $("#track-count").textContent="0"+(active+1)+" / 03";
   if(!reduced.matches&&current==="programme") {
-    flash.animate([{opacity:.42},{opacity:0}],{duration:380,easing:"ease-out"});
+    flash.animate([{opacity:.12},{opacity:0}],{duration:380,easing:"ease-out"});
     $(".case-ticket").animate([{opacity:.2,transform:"translateY(-19px) rotate(-3deg)"},{opacity:1,transform:"none"}],{duration:480,easing:"cubic-bezier(.18,.75,.17,1)"});
   }
   setVideoState();
@@ -85,14 +85,14 @@ async function dive(view){
   else {
     overlay.classList.add("running");
     const photo=$(".dive-photo");
-    const glow=$(".dive-glow");
+    const washLayer=$(".dive-wash");
     const ease="cubic-bezier(.55,.08,.22,1)";
     const zoom=photo.animate(entering?[
       {transform:"scale(1)",opacity:1},{transform:"scale(1.7)",opacity:1,offset:.42},{transform:"scale(7)",opacity:.86}
     ]:[
       {transform:"scale(5)",opacity:.75},{transform:"scale(1.1)",opacity:1}
     ],{duration:entering?1100:710,easing:ease,fill:"both"});
-    const wash=glow.animate(entering?[
+    const wash=washLayer.animate(entering?[
       {opacity:0},{opacity:0,offset:.53},{opacity:1}
     ]:[{opacity:1},{opacity:0,offset:.7},{opacity:0}],{duration:entering?1100:710,easing:ease,fill:"both"});
     await zoom.finished.catch(()=>{});
@@ -174,7 +174,7 @@ const canvas=$("#glyphs");
 const ctx=canvas.getContext("2d");
 const modeButtons=all("[data-mode]");
 const chars="⋅+*01210=+⋅";
-const colors=["#4560a0","#738add","#a9bfff","#d3fa6e","#75e0e0"];
+const colors=["#667367","#869285","#a8b0a1","#ddd8c4","#aebeab"];
 const count=410;
 const glyphs=Array.from({length:count},(_,i)=>({
   u:((i*73)%count)/count,v:((i*113+19)%count)/count,

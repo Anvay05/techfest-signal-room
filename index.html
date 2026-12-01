@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10142e">
+<meta name="description" content="Signal Room, an independent landing-page concept for Techfest IIT Bombay by Anvay Shinde.">
+<title>Techfest IIT Bombay — Signal Room</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span><span>TECHFEST<small>IIT BOMBAY</small></span></a>
+<liquid-glass class="nav-shell" radius="28" renderer="svg" frost="0.18"><nav aria-label="Main"><a href="#programme">Programme</a><a href="#signal">Signal Lab</a><a href="#visit">Plan a visit</a></nav></liquid-glass>
+<a class="official" href="https://techfest.org/">Official site <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="badge"><span></span> 30TH EDITION · IIT BOMBAY</p>
+    <h1 id="hero-title">THE FUTURE<br>IS <em>HANDS-ON.</em></h1>
+    <p class="hero-lede">Build a robot, work alongside engineers, or spend the day exploring what students are making.</p>
+    <button type="button" class="cta" id="enter-programme">Explore the programme <span aria-hidden="true">↘</span></button>
+  </div>
+  <div class="hero-bottom"><p class="mono">16–18 DEC 2026 <span></span> POWAI, MUMBAI</p><button type="button" class="screen-hotspot" id="enter-screen" aria-label="Open the programme from the laptop screen"><span aria-hidden="true">⌗</span> ENTER THE SCREEN</button></div>
+</section>
+<section class="programme" id="programme" aria-labelledby="programme-title">
+  <div class="section-grid">
+    <div class="section-intro"><p class="eyebrow"><span>01</span> THE PROGRAMME</p><h2 id="programme-title">What will<br>you <em>build?</em></h2><p>Pick a track to see what happens on the festival floor and find its official page.</p></div>
+    <div class="terminal" id="programme-panel">
+      <div class="terminal-top"><div class="terminal-dots" aria-hidden="true">● ● ●</div><span class="mono">TECHFEST / PROGRAMME</span></div>
+      <div class="tabs" role="tablist" aria-label="Programme tracks">
+        <button type="button" role="tab" id="tab-compete" aria-controls="programme-detail" aria-selected="true">Compete</button>
+        <button type="button" role="tab" id="tab-learn" aria-controls="programme-detail" aria-selected="false" tabindex="-1">Learn</button>
+        <button type="button" role="tab" id="tab-explore" aria-controls="programme-detail" aria-selected="false" tabindex="-1">Explore</button>
+      </div>
+      <div class="programme-detail" id="programme-detail" role="tabpanel" aria-labelledby="tab-compete" tabindex="0">
+        <img id="track-image" src="./assets/compete.webp" alt="A small wheeled robot on a competition workbench">
+        <div class="track-copy"><h3 id="track-title">Competitions</h3><p id="track-summary">Design, prototype and test your ideas in robotics and engineering challenges.</p><a id="track-url" href="https://techfest.org/competitions">Browse competitions <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="terminal-bottom"><button type="button" id="track-prev" aria-label="Previous programme track">←</button><span class="mono" id="track-count" aria-live="polite">01 / 03</span><button type="button" id="track-next" aria-label="Next programme track">→</button></div>
+    </div>
+  </div>
+</section>
+<section class="signal" id="signal" aria-labelledby="signal-title">
+  <div class="section-grid signal-grid">
+    <div class="section-intro"><p class="eyebrow"><span>02</span> SIGNAL LAB</p><h2 id="signal-title">Play with<br><em>the signal.</em></h2><p>Switch patterns or tap the field to scatter its characters.</p></div>
+    <div class="signal-screen" id="signal-screen">
+      <canvas id="glyphs" aria-hidden="true"></canvas>
+      <liquid-glass class="signal-glass" radius="23" renderer="svg" frost="0.18"><div class="signal-switch" role="group" aria-label="Signal pattern"><button type="button" data-mode="wave" aria-pressed="true">Wave</button><button type="button" data-mode="orbit" aria-pressed="false">Orbit</button><button type="button" data-mode="swarm" aria-pressed="false">Swarm</button></div></liquid-glass>
+      <button type="button" class="scatter" id="scatter">Scatter <span aria-hidden="true">✳</span></button>
+    </div>
+  </div>
+</section>
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="section-grid">
+    <div class="section-intro"><p class="eyebrow"><span>03</span> VISIT IIT BOMBAY</p><h2 id="visit-title">See you<br>in <em>Powai.</em></h2><p>Check stay options, find the festival team, or represent Techfest on your campus.</p></div>
+    <div class="visit-links"><a href="https://techfest.org/accommodation"><span>Accommodation<small>Find campus stay information</small></span><span aria-hidden="true">↗</span></a><a href="https://ca.techfest.org/"><span>Campus Ambassador<small>Explore the college ambassador programme</small></span><span aria-hidden="true">↗</span></a><a href="https://techfest.org/contactus"><span>Contact Techfest<small>Find the official festival team</small></span><span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+</main>
+<footer><a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span><span>TECHFEST<small>SIGNAL ROOM</small></span></a><p>Independent design concept by Anvay Shinde.</p><a href="https://techfest.org/">techfest.org ↗</a></footer>
+<div class="dive-overlay" aria-hidden="true"><div></div></div>
+</body>
+</html>

@@ -16,32 +16,41 @@
 <liquid-glass class="nav-shell" radius="28" renderer="svg" frost="0.18"><nav aria-label="Main"><a href="#programme">Programme</a><a href="#signal">Signal Lab</a><a href="#visit">Plan a visit</a></nav></liquid-glass>
 <a class="official" href="https://techfest.org/">Official site <span aria-hidden="true">↗</span></a>
 </header>
-<main id="main">
+<main id="main" class="view-stage">
 <section class="hero" id="top" aria-labelledby="hero-title">
   <div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-content">
     <p class="badge"><span></span> 30TH EDITION · IIT BOMBAY</p>
-    <h1 id="hero-title">THE FUTURE<br>IS <em>HANDS-ON.</em></h1>
+    <h1 id="hero-title">TECHFEST</h1><p class="hero-script">The future is hands-on.</p>
     <p class="hero-lede">Build a robot, work alongside engineers, or spend the day exploring what students are making.</p>
     <button type="button" class="cta" id="enter-programme">Explore the programme <span aria-hidden="true">↘</span></button>
   </div>
-  <div class="hero-bottom"><p class="mono">16–18 DEC 2026 <span></span> POWAI, MUMBAI</p><button type="button" class="screen-hotspot" id="enter-screen" aria-label="Open the programme from the laptop screen"><span aria-hidden="true">⌗</span> ENTER THE SCREEN</button></div>
+  <aside class="festival-pass" aria-label="Techfest visitor pass"><div class="pass-card"><span aria-hidden="true">✳</span><b>FESTIVAL<br>PASS</b><small>TECHFEST 2026<br>IIT BOMBAY</small></div></aside>
+  <div class="hero-bottom"><p class="mono">16–18 DEC 2026 <span></span> POWAI, MUMBAI</p><button type="button" class="screen-hotspot" id="enter-screen" aria-label="Open the programme from the laptop screen"><span aria-hidden="true">↓</span> SCROLL INTO THE PROGRAMME</button></div>
 </section>
 <section class="programme" id="programme" aria-labelledby="programme-title">
-  <div class="section-grid">
-    <div class="section-intro"><p class="eyebrow"><span>01</span> THE PROGRAMME</p><h2 id="programme-title">What will<br> you <em>build?</em></h2><p>Pick a track to see what happens on the festival floor and find its official page.</p></div>
-    <div class="terminal" id="programme-panel">
-      <div class="terminal-top"><div class="terminal-dots" aria-hidden="true">● ● ●</div><span class="mono">TECHFEST / PROGRAMME</span></div>
+  <div class="programme-layout">
+    <div class="case-notes"><p class="eyebrow"><span>01</span> THE PROGRAMME</p><h2 id="programme-title">What will you <em>build?</em></h2><p id="track-summary">Design, prototype and test your ideas in robotics and engineering challenges.</p><a id="track-url" href="https://techfest.org/competitions">Browse competitions <span aria-hidden="true">↗</span></a></div>
+    <div class="laptop-case">
+      <div class="laptop-frame" id="programme-panel">
+        <div class="frame-camera" aria-hidden="true"></div>
+        <div class="programme-detail" id="programme-detail" role="tabpanel" aria-labelledby="tab-compete">
+          <video id="track-video" src="./assets/compete.mp4" poster="./assets/compete.webp" muted loop playsinline preload="metadata" aria-label="Animated illustration of a robotics competition"></video>
+          <button class="screen-hit" type="button" aria-label="Show next programme track"></button>
+          <div class="case-flash" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="laptop-base" aria-hidden="true"></div>
       <div class="tabs" role="tablist" aria-label="Programme tracks">
         <button type="button" role="tab" id="tab-compete" aria-controls="programme-detail" aria-selected="true">Compete</button>
         <button type="button" role="tab" id="tab-learn" aria-controls="programme-detail" aria-selected="false" tabindex="-1">Learn</button>
         <button type="button" role="tab" id="tab-explore" aria-controls="programme-detail" aria-selected="false" tabindex="-1">Explore</button>
       </div>
-      <div class="programme-detail" id="programme-detail" role="tabpanel" aria-labelledby="tab-compete" tabindex="0">
-        <img id="track-image" src="./assets/compete.webp" alt="A small wheeled robot on a competition workbench">
-        <div class="track-copy"><h3 id="track-title">Competitions</h3><p id="track-summary">Design, prototype and test your ideas in robotics and engineering challenges.</p><a id="track-url" href="https://techfest.org/competitions">Browse competitions <span aria-hidden="true">↗</span></a></div>
-      </div>
+    </div>
+    <div class="case-side">
+      <div class="case-ticket"><p class="mono">TECHFEST PROGRAMME</p><h3 id="track-title">Competitions</h3><p id="track-type">ENGINEERING CHALLENGES</p><p>16–18 DEC 2026 · IIT BOMBAY</p></div>
       <div class="terminal-bottom"><button type="button" id="track-prev" aria-label="Previous programme track">←</button><span class="mono" id="track-count" aria-live="polite">01 / 03</span><button type="button" id="track-next" aria-label="Next programme track">→</button></div>
+      <a class="return-link" href="#top">Back to Techfest</a>
     </div>
   </div>
 </section>
@@ -63,6 +72,6 @@
 </section>
 </main>
 <footer><a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span><span>TECHFEST<small>SIGNAL ROOM</small></span></a><p>Independent design concept by Anvay Shinde.</p><a href="https://techfest.org/">techfest.org ↗</a></footer>
-<div class="dive-overlay" aria-hidden="true"><div></div></div>
+<div class="dive-overlay" aria-hidden="true"><div class="dive-photo"></div><div class="dive-glow"></div></div>
 </body>
 </html>
